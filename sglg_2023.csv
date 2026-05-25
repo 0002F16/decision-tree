@@ -1,0 +1,139 @@
+lgu_name,region,lgu_type,income_class,consecutive_wins,sglg_2023
+# ── SOURCES ────────────────────────────────────────────────────────────────────
+# sglg_2023  : DILG 2023 SGLG Awardees List (official PDF, DILG-OSEC 12012023-034)
+# income_class: BLGF LGU Income Classification (public record, blgf.gov.ph)
+#               0=Special/HUC  1=1st  2=2nd  3=3rd  4=4th  5=5th  6=6th
+# consecutive_wins: BetterGov.ph historical SGLG data (2015–2019, 2022–2023 = 7 yrs)
+# lgu_type   : 0=Province  1=City  2=Municipality
+# region     : 1=NCR 2=CAR 3=I 4=II 5=III 6=IVA 7=MIMAROPA 8=V 9=VI
+#              10=VII 11=VIII 12=IX 13=X 14=XI 15=XII 16=XIII 17=BARMM
+# ── AWARDEES (label = 1) ───────────────────────────────────────────────────────
+# Provinces
+Bulacan,5,0,1,7,1
+Aklan,9,0,3,7,1
+Quirino,4,0,3,7,1
+Nueva Ecija,5,0,1,3,1
+Tarlac,5,0,2,4,1
+Laguna,6,0,1,5,1
+Negros Occidental,9,0,1,5,1
+Leyte,11,0,1,4,1
+Ilocos Norte,3,0,2,3,1
+Ilocos Sur,3,0,2,3,1
+Bataan,5,0,2,3,1
+Samar,11,0,3,3,1
+Lanao Del Norte,13,0,3,3,1
+South Cotabato,15,0,2,4,1
+Davao Del Norte,14,0,2,2,1
+Sultan Kudarat,15,0,3,2,1
+Mountain Province,2,0,3,2,1
+Biliran,11,0,4,3,1
+Guimaras,9,0,4,3,1
+Sarangani,15,0,4,2,1
+Camarines Norte,8,0,3,2,1
+Occidental Mindoro,7,0,3,1,1
+# Cities
+Mandaluyong,1,1,0,7,1
+Caloocan,1,1,0,5,1
+Bacoor,6,1,1,7,1
+San Carlos (Negros Occ),9,1,1,7,1
+Mabalacat,5,1,2,7,1
+Quezon City,1,1,0,4,1
+Marikina,1,1,0,5,1
+Muntinlupa,1,1,0,3,1
+Valenzuela,1,1,0,5,1
+Navotas,1,1,1,3,1
+Pasig,1,1,0,4,1
+Pasay,1,1,1,3,1
+San Juan,1,1,0,4,1
+Malabon,1,1,1,3,1
+Angeles,5,1,1,6,1
+Meycauayan,5,1,1,3,1
+Cagayan de Oro,13,1,0,5,1
+Bacolod,9,1,1,3,1
+Dasmariñas,6,1,1,3,1
+Imus,6,1,1,2,1
+General Trias,6,1,1,2,1
+Tagaytay,6,1,2,2,1
+Tabuk,2,1,3,2,1
+Alaminos,3,1,2,2,1
+Urdaneta,3,1,2,3,1
+Santiago,4,1,2,3,1
+Digos,14,1,2,2,1
+Tandag,16,1,3,2,1
+Lamitan,17,1,3,1,1
+Kidapawan,15,1,2,1,1
+# Municipalities
+Plaridel,5,2,3,7,1
+Floridablanca,5,2,3,7,1
+Victoria (Tarlac),5,2,4,7,1
+Barugo,11,2,5,7,1
+Kapatagan,13,2,5,7,1
+Caoayan,3,2,5,7,1
+Alcala (Pangasinan),3,2,4,7,1
+San Mateo (Isabela),4,2,4,6,1
+Saguday,4,2,5,6,1
+Carmona,6,2,2,6,1
+Naic,6,2,3,3,1
+Galimuyod,3,2,5,3,1
+Malay,9,2,3,4,1
+Loboc,10,2,5,2,1
+Daanbantayan,10,2,4,3,1
+Catarman,11,2,3,3,1
+Labason,12,2,5,2,1
+Manolo Fortich,13,2,3,3,1
+Maramag,13,2,3,2,1
+Compostela,14,2,3,2,1
+Polomolok,15,2,3,3,1
+Pigcawayan,15,2,4,2,1
+Malungon,15,2,4,2,1
+Claver,16,2,4,2,1
+Piagapo,17,2,5,1,1
+Ampatuan,17,2,5,1,1
+Paglat,17,2,6,1,1
+Barira,17,2,6,0,1
+Sumisip,17,2,5,0,1
+Talayan,17,2,6,0,1
+# ── NON-AWARDEES (label = 0) ───────────────────────────────────────────────────
+# Provinces — real LGUs absent from the 2023 list
+Maguindanao del Norte,17,0,3,0,0
+Sulu,17,0,4,0,0
+Tawi-Tawi,17,0,5,0,0
+Abra,2,0,4,1,0
+Apayao,2,0,5,0,0
+Masbate,8,0,4,0,0
+Eastern Samar,11,0,4,1,0
+Zamboanga del Norte,12,0,3,1,0
+Zamboanga Sibugay,12,0,4,0,0
+Bukidnon,13,0,2,1,0
+Maguindanao del Sur,17,0,3,0,0
+Basilan,17,0,4,0,0
+Aurora,4,0,4,1,0
+Batanes,2,0,5,0,0
+Catanduanes,8,0,4,1,0
+# Cities — real LGUs absent from the 2023 list
+Manila,1,1,0,1,0
+Makati,1,1,0,0,0
+Las Piñas,1,1,1,2,0
+Parañaque,1,1,1,1,0
+Taguig,1,1,0,0,0
+Cebu City,10,1,0,0,0
+Davao City,14,1,0,2,0
+Zamboanga City,12,1,0,1,0
+General Santos,15,1,1,1,0
+Iloilo City,9,1,0,2,0
+Calbayog,11,1,2,0,0
+Cotabato City,15,1,2,0,0
+Marawi,17,1,3,0,0
+Sorsogon City,8,1,2,1,0
+Dagupan,3,1,1,1,0
+# Municipalities — real LGUs absent from the 2023 list
+Midsayap,15,2,3,0,0
+Datu Odin Sinsuat,17,2,4,0,0
+Jolo,17,2,5,0,0
+Parang (Maguindanao),17,2,5,0,0
+Tuburan,10,2,4,1,0
+Kabacan,15,2,3,1,0
+Pagadian,12,2,3,0,0
+Bongao,17,2,4,0,0
+Ipil,12,2,4,1,0
+Glan,15,2,4,1,0
